@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<!-- white_logos mark: Netflix, from Simple Icons 13.21.0 (CC0). The brand itself belongs to its owner. -->
-<vector xmlns:android="http://schemas.android.com/apk/res/android"
-    android:width="128dp" android:height="128dp"
-    android:viewportWidth="34" android:viewportHeight="34">
-    <group android:translateX="5" android:translateY="5">
-        <path android:fillColor="#FFFFFFFF" android:pathData="M5.398 0v.006c3.028 8.556 5.37 15.175 8.348 23.596 2.344.058 4.85.398 4.854.398-2.8-7.924-5.923-16.747-8.487-24zm8.489 0v9.63L18.6 22.951c-.043-7.86-.004-15.913.002-22.95zM5.398 1.05V24c1.873-.225 2.81-.312 4.715-.398v-9.22z" />
-    </group>
-</vector>
