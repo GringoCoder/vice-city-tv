@@ -1,0 +1,11 @@
+# machine-specific or private: never commit these
+backup/
+tools/venv/
+tools/adbkey
+tools/adbkey.pub
+**/build/
+**/.gradle/
+local.properties
+*.keystore
+*.jks
+shots/

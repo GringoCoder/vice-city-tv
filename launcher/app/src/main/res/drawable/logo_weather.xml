@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- white_logos mark for the weather module card: a sun behind a cloud, solid white like the other marks.
+     The cloud outline is Material Icons' "cloud" (Apache 2.0). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="128dp" android:height="104dp"
+    android:viewportWidth="46" android:viewportHeight="37">
+    <group android:translateX="7" android:translateY="5.5">
+    <path android:fillColor="#FFFFFFFF"
+        android:pathData="M6.20,9.50a4.3,4.3 0,1 1,8.60,0a4.3,4.3 0,1 1,-8.60,0z" />
+    <path android:strokeColor="#FFFFFFFF" android:strokeWidth="1.6" android:strokeLineCap="round"
+        android:pathData="M10.50,3.40L10.50,1.20M14.81,5.19L16.37,3.63M16.60,9.50L18.80,9.50M14.81,13.81L16.37,15.37M10.50,15.60L10.50,17.80M6.19,13.81L4.63,15.37M4.40,9.50L2.20,9.50M6.19,5.19L4.63,3.63" />
+    <!-- A dark rim around the cloud keeps the sun from melting into it; it is drawn in the wallpaper's black. -->
+    <group android:translateX="7.6" android:translateY="5.4" android:scaleX="0.98" android:scaleY="0.98">
+        <path android:strokeColor="#E6000000" android:strokeWidth="2.4" android:pathData="M19.35,10.04C18.67,6.59 15.64,4 12,4 9.11,4 6.6,5.64 5.35,8.04 2.34,8.36 0,10.91 0,14c0,3.31 2.69,6 6,6h13c2.76,0 5,-2.24 5,-5 0,-2.64 -2.05,-4.78 -4.65,-4.96z" />
+        <path android:fillColor="#FFFFFFFF" android:pathData="M19.35,10.04C18.67,6.59 15.64,4 12,4 9.11,4 6.6,5.64 5.35,8.04 2.34,8.36 0,10.91 0,14c0,3.31 2.69,6 6,6h13c2.76,0 5,-2.24 5,-5 0,-2.64 -2.05,-4.78 -4.65,-4.96z" />
+    </group>
+    </group>
+</vector>
