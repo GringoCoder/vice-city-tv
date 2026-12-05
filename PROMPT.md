@@ -9,8 +9,7 @@ then go back → Developer options → turn on USB debugging (and Network/ADB de
 it). Keep the TV on until the end. Some boxes cut power to their USB port while USB debugging is on, so
 a USB drive or Ethernet adapter on that port can drop until you switch debugging off again.
 
-**Before you paste:** fill in your TV's model. The repo is private: the computer you paste into must be
-signed in to GitHub (`gh auth login`) with access to it, or the clone in the prompt will fail.
+**Before you paste:** fill in your TV's model.
 
 ---
 
